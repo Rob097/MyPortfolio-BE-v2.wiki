@@ -1,4 +1,4 @@
-Auth is the microservice used for **registration **and **authentication** of users. Its core functionalities are based on **Spring Security**.
+Auth is the microservice used for **registration** and **authentication** of users. Its core functionalities are based on **Spring Security**.
 First of all, this microservice is connected to our **MySql** database through a jdbc connection to a private database used to store information about the accounts of users, roles and privileges.
 The authentication is based on **JWT Token**.
 Every account can have one or more roles, and every role has related a list of privileges.
